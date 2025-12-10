@@ -1,6 +1,40 @@
-# React + TypeScript + Vite
+# testpermis
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Application React + TypeScript + Vite pour la gestion de stages de permis.
+
+## Déploiement sur GitHub Pages
+
+Cette application est configurée pour être déployée automatiquement sur GitHub Pages.
+
+### Configuration effectuée
+
+1. ✅ Configuration de Vite avec le base path `/testpermis/`
+2. ✅ Configuration de React Router avec le basename `/testpermis`
+3. ✅ Workflow GitHub Actions pour le déploiement automatique
+4. ✅ Fichier `.nojekyll` pour désactiver Jekyll
+5. ✅ Fichier `404.html` pour gérer les routes React Router
+
+### Étapes pour activer GitHub Pages
+
+1. Allez dans les paramètres de votre repository GitHub (`Settings` > `Pages`)
+2. Sous "Source", sélectionnez "GitHub Actions"
+3. Le workflow se déclenchera automatiquement à chaque push sur la branche `main`
+4. Votre site sera disponible à l'adresse : `https://pnyxxx.github.io/testpermis/`
+
+### Développement local
+
+```bash
+npm install
+npm run dev
+```
+
+### Build
+
+```bash
+npm run build
+```
+
+Le dossier `dist/` contiendra les fichiers à déployer.
 
 Currently, two official plugins are available:
 

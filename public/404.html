@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>testpermis</title>
+    <script>
+      // Redirection vers index.html pour que React Router gère les routes
+      var path = window.location.pathname;
+      var search = window.location.search;
+      var hash = window.location.hash;
+      
+      // Si on est sur GitHub Pages avec le base path /testpermis/
+      if (path.startsWith('/testpermis/')) {
+        var newPath = path.replace('/testpermis', '') || '/';
+        window.location.replace('/testpermis/index.html' + newPath + search + hash);
+      } else {
+        // Fallback pour développement local
+        window.location.replace('/index.html' + path + search + hash);
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <p>Redirection en cours...</p>
+  </body>
+</html>
+
